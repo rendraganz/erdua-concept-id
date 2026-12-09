@@ -12,6 +12,8 @@ Aplikasi web statis (Vite + Vanilla JavaScript) untuk katalog dan pemesanan laya
 - **Autentikasi demo**: login & daftar (akun baru sebagai pembeli), pembatasan akses berbasis peran.
 - **UI responsif**: mobile-first, mode terang/gelap, glassmorphism.
 
+## Url App
+[https://r2-concept-id.vercel.app/](https://r2-concept-id.vercel.app/)
 ## Peran & akses
 | Peran | Akses |
 |---|---|
